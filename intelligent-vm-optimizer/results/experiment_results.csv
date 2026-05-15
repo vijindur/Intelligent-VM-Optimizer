@@ -1,0 +1,2 @@
+algorithm,workload,runSeed,utilization,slaCompliance,energyEfficiency,energyConsumption,averageResponseTime,migrationCount,migrationCost,migrationDowntimeMs,topologyPenalty,hostOverloadRate,avgQueueDelay,makespan,throughputJobsPerTime,responseP95,convergenceStart,convergenceEnd
+HYBRID,VARIABLE,11,0.0286,0.6889,0.3454,5.0561,9476.5891,7.0000,5.6817,9469.5679,32.7600,0.0000,4129.2335,19004.2339,0.0005,18963.5672,0.0000,0.0000

@@ -1,0 +1,22 @@
+[ {
+  "algorithm" : "HYBRID",
+  "workload" : "VARIABLE",
+  "runSeed" : 11,
+  "utilization" : 0.028628121482001417,
+  "slaCompliance" : 0.6888888888888889,
+  "energyEfficiency" : 0.3453754629275764,
+  "energyConsumption" : 5.056091666726712,
+  "averageResponseTime" : 9476.589143610541,
+  "extraMetrics" : {
+    "migrationCount" : 7.0,
+    "migrationCost" : 5.681740722656249,
+    "migrationDowntimeMs" : 9469.56787109375,
+    "topologyPenalty" : 32.75999999999999,
+    "hostOverloadRate" : 0.0,
+    "avgQueueDelay" : 4129.233482443482,
+    "makespan" : 19004.233863636364,
+    "throughputJobsPerTime" : 4.7357868065500095E-4,
+    "responseP95" : 18963.567196969696,
+    "timelineSteps" : 3.0
+  }
+} ]
